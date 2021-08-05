@@ -82,6 +82,8 @@ Si acecemos a `http://localhost:8000`, nos redirigir√° a la pagina de instalaci√
 
 ![WP-3](https://user-images.githubusercontent.com/43603247/128343682-2230cb5e-b018-4b13-8c2d-c80cd95a0d36.jpg)
 
+# Captura de el estado de los contenedores:
+![DockerPs-a](https://user-images.githubusercontent.com/43603247/128344536-24392b7f-b791-4192-9075-4c98de5b2665.jpg)
 
 
 
