@@ -23,7 +23,24 @@ Seguiremos los pasos de la creación de la maquina virtual y al terminar, podrem
 # Docker
 
 ### Dirección de la imagen en Docker Hub:
-[Python Docker en DockerHub](https://hub.docker.com/_/python)
+[Getting Started](https://hub.docker.com/_/getting-started)
 
-Debemos ejecutar el comando 
-`docker pull python`
+Debemos ejecutar el comando para crear el contenedor
+`docker run -d -p 80:80 docker/getting-started`
+
+Al no encontrar la imagen, la descargará automáticamente y luego creará el contenedor
+
+![docker-1](https://user-images.githubusercontent.com/43603247/128333682-6a72a9d6-ba18-4320-a54d-ed156a019a0d.jpg)
+
+La imagen terminará de descargarse. Una ver descargada y creada, podremos navegar a la URL http://localhost/ y ver como nos muestra la documentación de Docker.
+
+![docker-2](https://user-images.githubusercontent.com/43603247/128334030-bd266c6c-6a86-4032-88f4-bae8d6f9b8dd.jpg)
+
+Si abrimos el Portainer, podremos observar que nuestro contenedor está corriendo:
+
+![docker-3](https://user-images.githubusercontent.com/43603247/128334655-afd7cc9d-50e5-478d-9fdb-5d6751463a22.jpg)
+
+Y también podremos ver las estadísticas de uso de los recursos del contenedor:
+
+![docker-4](https://user-images.githubusercontent.com/43603247/128334653-585efb40-308e-4615-9660-ab8b158a7239.jpg)
+
