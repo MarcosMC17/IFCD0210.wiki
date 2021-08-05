@@ -69,7 +69,18 @@ Si ejecutamos el comando `docker ps` podremos ver como el contenedor de mySql es
 # Despliegue de CMS
 
 Desplegaré un contenedor de wordpress.
-Para ello crearé un archivo `docker-compose.yml`
+Para ello crearé un directorio dedicado al wordpress y dentro un archivo `docker-compose.yml` y le daré el siguiente contenido:
+
+![WP-1](https://user-images.githubusercontent.com/43603247/128343295-bfd15363-0505-47b3-9e3d-b1e7a9a8885d.jpg)
+
+
+Y a continuación, ejecutaré el comando `docker-compose up -d` para levantar el contenedor definido, cosa que podemos ver ejecutando `docker ps`:
+
+![WP-2](https://user-images.githubusercontent.com/43603247/128343294-302dbdc4-6c12-4e18-ab41-b97805730b1a.jpg)
+
+Si acecemos a `http://localhost:8000`, nos redirigirá a la pagina de instalación de wordpress, el cual podremos instalar sin problemas como cualquier otro wordpress sin dockerización:
+
+![WP-3](https://user-images.githubusercontent.com/43603247/128343682-2230cb5e-b018-4b13-8c2d-c80cd95a0d36.jpg)
 
 
 
