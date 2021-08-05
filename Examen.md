@@ -44,3 +44,33 @@ Y también podremos ver las estadísticas de uso de los recursos del contenedor:
 
 ![docker-4](https://user-images.githubusercontent.com/43603247/128334653-585efb40-308e-4615-9660-ab8b158a7239.jpg)
 
+#Docker-compose
+
+Para la creación del contenedor con docker-compose, deberemos crear la carpeta donde queremos el archivo YML y seguidamente, crear el archivo `docker-compose.yml`
+
+![dkCompose-1](https://user-images.githubusercontent.com/43603247/128339599-aaf66d68-a102-402c-a480-8e21659964df.jpg)
+
+El fichero `docker-compose.yml`, podemos crearlo con `touch` y editarlo con `nano` o `vi`. A este fichero le daremos el siguiente contenido.
+![dkCompose-2](https://user-images.githubusercontent.com/43603247/128341436-4a2c30f6-e027-4a58-8ea0-937934d6d31c.jpg)
+
+Para añadir el fichero a PHPMyAdmin, añadiremos el siguiente trozo de código en el fichero `docker-compose.yml`:
+
+![dkCompose-3](https://user-images.githubusercontent.com/43603247/128341443-b54e496c-c877-4334-ab0a-3e80354eaec7.jpg)
+
+Para ejecutar crear el contenedor ejecutaremos (desde el directorio donde se encuentra el fichero `docker-compose.yml`) el siguiente comando: 
+
+`docker-compose up -d`
+
+Si ejecutamos el comando `docker ps` podremos ver como el contenedor de mySql esta arrancado:
+
+![dkCompose-4](https://user-images.githubusercontent.com/43603247/128341810-4c95936c-f4d0-45e7-aba9-980949051376.jpg)
+
+
+# Despliegue de CMS
+
+Desplegaré un contenedor de wordpress.
+Para ello crearé un archivo `docker-compose.yml`
+
+
+
+
