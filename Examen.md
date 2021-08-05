@@ -44,7 +44,7 @@ Y también podremos ver las estadísticas de uso de los recursos del contenedor:
 
 ![docker-4](https://user-images.githubusercontent.com/43603247/128334653-585efb40-308e-4615-9660-ab8b158a7239.jpg)
 
-#Docker-compose
+# Docker-compose
 
 Para la creación del contenedor con docker-compose, deberemos crear la carpeta donde queremos el archivo YML y seguidamente, crear el archivo `docker-compose.yml`
 
