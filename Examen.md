@@ -3,7 +3,7 @@
 
 # Creación de una maquina virtual (tipo Windows)
 
-Al inicio de la creacion de la maquina, nos solicitará el el tipo de maquina virtual y el nombre de la misma, en mi caso Windows 10.
+Al inicio de la creación de la maquina, nos solicitará el el tipo de maquina virtual y el nombre de la misma, en mi caso Windows 10.
 
 ![Win-1](https://user-images.githubusercontent.com/43603247/128323586-1abc7ca6-1eb0-433b-a12c-901a14cf186d.jpg)
 
