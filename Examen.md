@@ -15,6 +15,15 @@ Nos solicitará crear un disco duro virtual (a elegir entre otras opciones) y es
 
 ![Win-3](https://user-images.githubusercontent.com/43603247/128323591-97359c0f-3974-4c08-a263-15e561e8988c.jpg)
 
-Seguiremos los pasos de la creacion de la maquina virtual y al terminar, podremos configurar en la opciones > pantalla, la cantidad de memoria de video que queremos dedicar a maquina virtual.
+Seguiremos los pasos de la creación de la maquina virtual y al terminar, podremos configurar en la opciones > pantalla, la cantidad de memoria de video que queremos dedicar a maquina virtual.
 
 ![Win-4](https://user-images.githubusercontent.com/43603247/128323583-9eb6b928-ed2e-4347-8b14-6d19f1e0b87b.jpg)
+
+
+# Docker
+
+### Dirección de la imagen en Docker Hub:
+[Python Docker en DockerHub](https://hub.docker.com/_/python)
+
+Debemos ejecutar el comando 
+`docker pull python`
