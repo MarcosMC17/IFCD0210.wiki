@@ -1,5 +1,5 @@
 # Estructura de mi repositorio IFCD0210
-![Estructura del repositorio](https://user-images.githubusercontent.com/43603247/128322223-ab4191fa-701b-40c1-9d79-1156481da910.png)
+![Repo](https://user-images.githubusercontent.com/43603247/128344022-71492ca1-a06c-4301-8311-44f465f82c0c.jpg)
 
 # Creación de una maquina virtual (tipo Windows)
 
